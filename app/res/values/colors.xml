@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="back">#F3F5F1</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text">#171A17</color>
+    <color name="muted">#565D57</color>
+    <color name="line">#DDE2DB</color>
+    <color name="primary">#1B6E32</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="ok_back">#D9F0DD</color>
+    <color name="ok_text">#0F4A20</color>
+    <color name="bad_back">#FBDEDB</color>
+    <color name="bad_text">#8C1D18</color>
+    <color name="warn_back">#FFE6C2</color>
+    <color name="warn_text">#6B3D00</color>
+    <color name="disabled">#E6EAE4</color>
+    <bool name="light_page">true</bool>
+</resources>

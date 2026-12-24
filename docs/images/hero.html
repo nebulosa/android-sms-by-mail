@@ -1,0 +1,16 @@
+<!DOCTYPE html><meta charset="utf-8">
+<!-- The picture on top of SMS by Mail's README: three of its real screenshots, side by side.
+     hero-light.webp and hero-dark.webp are the element #hero as a browser shows it, at 2x and with a
+     transparent page; ?dark takes the dark list. -->
+<style>
+body{margin:0;background:transparent}
+#hero{width:900px;height:470px;display:flex;gap:27px;box-sizing:border-box;padding:2px}
+.p{flex:1;height:466px;overflow:hidden;border-radius:26px;box-shadow:inset 0 0 0 1.5px #8b949e;padding:1.5px;box-sizing:border-box}
+.p img{width:100%;display:block;border-radius:24.5px}
+.p div{height:463px;overflow:hidden;border-radius:24.5px}
+</style>
+<div id="hero"></div>
+<script>
+const S='../screenshots/', dark=location.search==='?dark';
+hero.innerHTML=[dark?'list-dark':'list-light','sims','mail'].map(n=>`<div class="p"><div><img src="${S+n}.webp"></div></div>`).join('');
+</script>

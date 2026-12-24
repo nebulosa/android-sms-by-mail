@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A password manager that wants everything, and a form that asks not to be looked at. run.sh
+     builds it twice: Android does not let a password manager fill in its own forms. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="e2e.saver">
+    <uses-sdk android:minSdkVersion="34" android:targetSdkVersion="36" />
+    <uses-permission android:name="android.permission.DUMP" />
+    <queries>
+        <provider android:authorities="io.nebulosa.smsbymail" />
+    </queries>
+    <application android:label="Saver">
+        <activity android:name="e2e.saver.Form" android:exported="true" />
+        <activity android:name="e2e.saver.Knock" android:exported="true" />
+        <activity android:name="e2e.saver.Mail" android:exported="true"
+            android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar" />
+        <service android:name="e2e.saver.Saver" android:exported="true"
+            android:permission="android.permission.BIND_AUTOFILL_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.autofill.AutofillService" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>
